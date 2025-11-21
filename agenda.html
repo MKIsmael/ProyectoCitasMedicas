@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda tu Cita</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Citas Médicas en Línea</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="agenda.html" class="active">Agendar Cita</a>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h2>Selecciona la fecha y hora de tu cita</h2>
+    <form action="confirmacion.html" method="get">
+      <label for="fecha">Fecha</label>
+      <input type="date" id="fecha" name="fecha" required>
+
+      <label for="hora">Hora</label>
+      <input type="time" id="hora" name="hora" required>
+
+      <label for="doctor">Doctor</label>
+      <select id="doctor" name="doctor" required>
+        <option value="">Seleccione un doctor</option>
+        <option value="general">Médico General</option>
+        <option value="pediatria">Pediatría</option>
+        <option value="odontologia">Odontología</option>
+      </select>
+
+      <button type="submit" class="btn">Confirmar Cita</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Proyecto Final - Front End</p>
+  </footer>
+</body>
+</html>
